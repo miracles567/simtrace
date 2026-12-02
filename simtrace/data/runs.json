@@ -1,0 +1,27 @@
+{
+  "baseline": {
+    "task": "tabletop-pick", "seed": 42, "episodes": 20, "successes": 18,
+    "collision_failures": 1, "timeouts": 1, "median_inference_ms": 80.0,
+    "mean_forward_calls": 8.0
+  },
+  "collision": {
+    "task": "tabletop-pick", "seed": 42, "episodes": 20, "successes": 12,
+    "collision_failures": 7, "timeouts": 1, "median_inference_ms": 81.0,
+    "mean_forward_calls": 8.0
+  },
+  "slow": {
+    "task": "tabletop-pick", "seed": 42, "episodes": 20, "successes": 18,
+    "collision_failures": 1, "timeouts": 1, "median_inference_ms": 132.0,
+    "mean_forward_calls": 12.0
+  },
+  "timeout": {
+    "task": "tabletop-pick", "seed": 42, "episodes": 20, "successes": 11,
+    "collision_failures": 1, "timeouts": 8, "median_inference_ms": 85.0,
+    "mean_forward_calls": 8.0
+  },
+  "steady": {
+    "task": "tabletop-pick", "seed": 42, "episodes": 20, "successes": 18,
+    "collision_failures": 1, "timeouts": 1, "median_inference_ms": 81.0,
+    "mean_forward_calls": 8.0
+  }
+}
